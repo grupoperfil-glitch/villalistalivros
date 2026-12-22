@@ -16315,8 +16315,9 @@
       "title": "ERA UMA VEZ UMA BRUXA LIA ZATS MODERNA",
       "grade": "2º Ano",
       "class_name": "Matutino",
-      "available": true,
-      "reserved_by": null
+      "available": false,
+      "reserved_by": "HELENA RUDGE DE MORAES BARROS",
+      "reserved_student": "MAITE RUDGE PINHEIRO"
     },
     {
       "id": 1765483500,
@@ -25294,6 +25295,17 @@
       "class_name": "Matutino",
       "book_title": "A HISTÓRIA DAS COISAS FRANCISCO MARQUES SARAIVA",
       "timestamp": "2026-12-22 13:19"
+    },
+    {
+      "reservation_id": 1797945883,
+      "book_id": 1765483499,
+      "category": "Livro",
+      "parent_name": "HELENA RUDGE DE MORAES BARROS",
+      "student_name": "MAITE RUDGE PINHEIRO",
+      "grade": "2º Ano",
+      "class_name": "Matutino",
+      "book_title": "ERA UMA VEZ UMA BRUXA LIA ZATS MODERNA",
+      "timestamp": "2026-12-22 13:24"
     }
   ],
   "students_db": [
