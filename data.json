@@ -16211,8 +16211,9 @@
       "title": "A HISTÓRIA DAS COISAS FRANCISCO MARQUES SARAIVA",
       "grade": "2º Ano",
       "class_name": "Matutino",
-      "available": true,
-      "reserved_by": null
+      "available": false,
+      "reserved_by": "HELENA RUDGE DE MORAES BARROS",
+      "reserved_student": "MAITE RUDGE PINHEIRO"
     },
     {
       "id": 1765483489,
@@ -25293,6 +25294,17 @@
       "class_name": "Vespertino",
       "book_title": "MUITO ESPECIAL STEPHEN MICHAEL KING BRINQUE BOOK",
       "timestamp": "2026-09-15 14:05"
+    },
+    {
+      "reservation_id": 1797945574,
+      "book_id": 1765483486,
+      "category": "Livro",
+      "parent_name": "HELENA RUDGE DE MORAES BARROS",
+      "student_name": "MAITE RUDGE PINHEIRO",
+      "grade": "2º Ano",
+      "class_name": "Matutino",
+      "book_title": "A HISTÓRIA DAS COISAS FRANCISCO MARQUES SARAIVA",
+      "timestamp": "2026-12-22 13:19"
     }
   ],
   "students_db": [
